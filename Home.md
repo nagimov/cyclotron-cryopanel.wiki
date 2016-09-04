@@ -15,6 +15,9 @@
 - `cp` - isobaric heat capacity [J/kg]
 - `x` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 
+### Indexing streams
+- streams are indexed with letters, e.g. `p_a`, `T_b`
+- inlets and outlets are indexed with `_in` and `_out`, e.g. `p_a_in`, `T_b_out`
 
 ### Heat exchanger parameters
 
