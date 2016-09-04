@@ -1,6 +1,6 @@
 # Code agreements
 
-## Variables
+## Variable names
 
 ### Thermal properties
 
