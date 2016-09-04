@@ -1,3 +1,17 @@
+# Development
+
+## File structure
+
+We are going to develop this project using issues-based roadmap. Every issue will be submitted to a separate folder called `issue_01`, `issue_02`, etc.
+
+File names has to be more or less consistent within the project, e.g. `ode_solver.m`, `hx_energy_eqn_streams_ab.m`, `hx_copper_heat_capacity.m`, etc.
+
+## Results and discussions
+
+Results have to be submitted to the corresponding issue being solved. Pictures (sketches, graphs, etc.) and a brief text description of the result must be attached to the issue as well. Source code files must be committed and pushed to the repo, one folder per issue.
+
+Bugfixes and same-issue updates must be properly described in the commit message and briefly touched in the issue discussion thread (i.e. *T_a_in variable changed to T_c_in* commit message and *variable names fix* issue thread comment).
+
 # Code agreements
 
 ## Variable names
