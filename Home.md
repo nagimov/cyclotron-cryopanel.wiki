@@ -13,7 +13,7 @@
 - `m` - mass [kg]
 - `f` - mass flow [kg/s]
 - `cp` - isobaric heat capacity [J/kg]
-- `x` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
+- `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 
 ### Indexing streams
 - streams are indexed with letters, e.g. `p_a`, `T_b`
@@ -21,9 +21,8 @@
 
 ### Heat exchanger parameters
 
-Total heat-exchange coefficient (UA): **describe it here**
-
-Total heat exchanger length (L): **describe it here**
+- `HX_UA` - total heat-exchange coefficient (UA): **describe it here**
+- `HX_L` - total heat exchanger length (L): **describe it here**
 
 ## Calculation of flow conditions
 
