@@ -38,6 +38,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `HX_UA` - total heat-exchange coefficient (UA): **describe it here**
 - `HX_L` - total heat exchanger length (L): **describe it here**
 
+# Project features
+
 ## Calculation of flow conditions
 
 For gases, it is easy to describe a current thermal state of the fluid using pressure and temperature. In our case, we are dealing with two-phase flows, so we are going to use pressure and enthalpy as a base fluid state parameters. When the temperature and quality of the flow is specified, the first step is to convert that to pressure-enthalpy coordinates.
