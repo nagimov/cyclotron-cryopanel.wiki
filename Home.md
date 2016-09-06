@@ -28,6 +28,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `f` - mass flow [kg/s]
 - `cp` - isobaric heat capacity [J/kg]
 - `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
+- `A` - surface area [m^2]
 
 ### Indexing streams
 - streams are indexed with letters, e.g. `p_a`, `T_b`
