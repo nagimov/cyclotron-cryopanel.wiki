@@ -37,6 +37,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
+- `rad` - radius [m]
 
 
 ### Indexing streams
