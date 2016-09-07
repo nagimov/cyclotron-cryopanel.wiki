@@ -30,7 +30,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `Q` - heat [J]
 - `rho` - density [kg/m^3]
 - `V` - volume [m^3]
-- `m` - mass [kg]
+- `M` - mass [kg]
+- `m` - mass flow [kg/s]
 - `F` - volumetric flow [m^3/s]
 - `cp` - isobaric heat capacity [J/kgK]
 - `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
