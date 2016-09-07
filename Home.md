@@ -1,10 +1,12 @@
 # Development
 
+
 ## File structure
 
 We are going to develop this project using issues-based roadmap. Every issue will be submitted to a separate folder called `issue_01`, `issue_02`, etc.
 
 File names has to be more or less consistent within the project, e.g. `ode_solver.m`, `hx_energy_eqn_streams_ab.m`, `hx_copper_heat_capacity.m`, etc.
+
 
 ## Results and discussions
 
@@ -12,9 +14,12 @@ Results have to be submitted to the corresponding issue being solved. Pictures (
 
 Bugfixes and same-issue updates must be properly described in the commit message and briefly touched in the issue discussion thread (i.e. *T_a_in variable changed to T_c_in* commit message and *variable names fix* issue thread comment).
 
+
 # Code agreements
 
+
 ## Variable names
+
 
 ### Thermal properties
 
@@ -33,12 +38,12 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
 
-## Units
-Since there's no internal functionality of MATLAB to keep track of units, we are working in SI units **everywhere**. A special care has to be taken with REPFOP outputs, since those are sometimes are not in SI (e.g. pressure is in `kPa`).
 
 ### Indexing streams
+
 - streams are indexed with letters, e.g. `p_a`, `T_b`
 - inlets and outlets are indexed with `_in` and `_out`, e.g. `p_a_in`, `T_b_out`
+
 
 ### Heat exchanger parameters
 
@@ -48,8 +53,16 @@ Since there's no internal functionality of MATLAB to keep track of units, we are
 
 - `HX_L` - total heat exchanger length (L) [m]
 
+
+## Units
+
+Since there's no internal functionality of MATLAB to keep track of units, we are working in SI units **everywhere**. A special care has to be taken with REPFOP outputs, since those are sometimes are not in SI (e.g. pressure is in `kPa`).
+
+
 # Project features
 
+
 ## Calculation of flow conditions
+
 
 For gases, it is easy to describe a current thermal state of the fluid using pressure and temperature. In our case, we are dealing with two-phase flows, so we are going to use pressure and enthalpy as a base fluid state parameters. When the temperature and quality of the flow is specified, the first step is to convert that to pressure-enthalpy coordinates.
