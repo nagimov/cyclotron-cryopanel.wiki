@@ -31,6 +31,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
+- 'diam' - diameter [m]
 
 
 ### Indexing streams
