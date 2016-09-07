@@ -33,6 +33,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
 
+## Units
+Since there's no internal functionality of MATLAB to keep track of units, we are working in SI units **everywhere**. A special care has to be taken with REPFOP outputs, since those are sometimes are not in SI (e.g. pressure is in `kPa`).
 
 ### Indexing streams
 - streams are indexed with letters, e.g. `p_a`, `T_b`
