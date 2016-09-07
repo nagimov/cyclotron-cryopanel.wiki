@@ -19,16 +19,18 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ### Thermal properties
 
 - `p` - pressure [Pa]
-- `h` - enthalpy [J/kg]
-- `T` - temperature [T]
-- `s` - entropy [J/(kg*K)]
+- `H` - enthalpy [J/kg]
+- `T` - temperature [K]
+- `S` - entropy [J/(kg*K)]
 - `rho` - density [kg/m^3]
 - `V` - volume [m^3]
 - `m` - mass [kg]
 - `F` - volumetric flow [m^3/s]
 - `cp` - isobaric heat capacity [J/kgK]
 - `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
-- `A` - surface area [m^2]
+- `As` - surface area [m^2]
+- `Ac` - cross sectional area [m^2]
+
 
 ### Indexing streams
 - streams are indexed with letters, e.g. `p_a`, `T_b`
