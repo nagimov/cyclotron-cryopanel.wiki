@@ -41,7 +41,9 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ### Heat exchanger parameters
 
 - `HX_UA` - total heat-exchange coefficient (UA) [W/m^2k]
+
 *If the heat flux is constant, we use the subscript to describe the streams between which heat transfer is taking place. For example HX_UA_bc means the heat flux is from stream B to stream C*
+
 - `HX_L` - total heat exchanger length (L) [m]
 
 # Project features
