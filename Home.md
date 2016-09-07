@@ -22,6 +22,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `H` - enthalpy [J/kg]
 - `T` - temperature [K]
 - `S` - entropy [J/(kg*K)]
+- `Q` - heat [J]
 - `rho` - density [kg/m^3]
 - `V` - volume [m^3]
 - `m` - mass [kg]
