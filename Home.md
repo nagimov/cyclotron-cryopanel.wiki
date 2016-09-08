@@ -25,6 +25,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 
 - `p` - pressure [Pa]
 - `H` - enthalpy [J/kg]
+- `U` - internal energy [J/kg]
 - `T` - temperature [K]
 - `S` - entropy [J/(kg*K)]
 - `Q` - heat [J]
@@ -38,7 +39,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
-- `rad` - radius [m]
+- `radius` - radius [m]
 
 
 ### Indexing streams
