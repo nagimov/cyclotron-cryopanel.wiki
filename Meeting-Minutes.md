@@ -9,6 +9,9 @@
 - [X] change `stage` to `slicing` or smth that like, 
 - [X] use more slices
 - [X] pull initial data to separate variables (eliminate penalties, e.g. static columns)
+- [ ] find the function in refprop that determines quality of stream
+
+_function not yet found - nothing in the help file or on the web_
 
 ## ideas for future thinking & research
 - use explicit equations of state (e.g. PRSV) instead of REFPROP
