@@ -1,8 +1,14 @@
-# 2016-09-07
+2016-09-07
+==========
 - [X] saturation curve
 - [X] implicit solver - use `ode15i` or finite difference method
 
-# 2016-09-08
+2016-09-08
+==========
 - [ ] play with time step, tolerances, iteration, etc
 - [ ] change `stage` to `slicing` or smth that like, use more slices
 - [ ] pull initial data to separate variables (eliminate penalties, e.g. static columns)
+
+## ideas for future thinking & research
+- use explicit equations of state (e.g. PRSV) instead of REFPROP
+- try different solvers instead of standard `fsolve`
