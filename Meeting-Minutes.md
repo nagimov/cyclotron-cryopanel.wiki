@@ -12,4 +12,5 @@
 ## ideas for future thinking & research
 - use explicit equations of state (e.g. PRSV) instead of REFPROP
 - try different solvers instead of standard `fsolve`
+
 _could try `fminsearch`_
