@@ -5,9 +5,9 @@
 
 2016-09-08
 ==========
-- [ ] play with time step, tolerances, iteration, etc
+- [X] play with time step, tolerances, iteration, etc
 - [X] change `stage` to `slicing` or smth that like, 
-- [ ] use more slices
+- [X] use more slices
 - [X] pull initial data to separate variables (eliminate penalties, e.g. static columns)
 
 ## ideas for future thinking & research
