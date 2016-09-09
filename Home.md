@@ -23,9 +23,9 @@ Bugfixes and same-issue updates must be properly described in the commit message
 
 ### Thermal properties
 
-- `p` - pressure [Pa]
-- `H` - enthalpy [J/kg]
-- `U` - internal energy [J/kg]
+- `p` - pressure [kPa]
+- `h` - enthalpy [J/kg]
+- `u` - internal energy [J/kg]
 - `T` - temperature [K]
 - `S` - entropy [J/(kg*K)]
 - `Q` - heat [J]
