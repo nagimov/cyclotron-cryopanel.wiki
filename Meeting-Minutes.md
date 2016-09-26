@@ -17,7 +17,7 @@ _function not yet found - nothing in the help file or on the web_
 ==========
 - [ ] refprop wrapper
 - [ ] COBYLA solver
-- [ ] Better methods for dU
+- [ ] Better methods for dU/dt
 - [ ] Works towards everything in terms of PH 
 
 ## ideas for future thinking & research
