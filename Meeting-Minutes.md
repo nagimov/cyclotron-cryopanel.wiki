@@ -18,7 +18,7 @@ _function not yet found - nothing in the help file or on the web_
 - [ ] refprop wrapper
 - [ ] COBYLA solver
 - [ ] Better methods for dU/dt
-- [ ] Works towards everything in terms of PH 
+- [ ] Works towards everything in terms of P-H 
 
 ## ideas for future thinking & research
 - use explicit equations of state (e.g. PRSV) instead of REFPROP
