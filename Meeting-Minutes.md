@@ -1,3 +1,14 @@
+2016-09-30
+==========
+- [ ] for case with a wall - swap fluids, check consistency
+- [ ] for case with overlapping temperature plots:
+    * plot Q[i]
+    * try constrained solver with an extra condition: T[i+1] >= T[i]
+- [ ] run the problem with liquid + gaseous phases without wall
+- [ ] investigate how can we do the scaling for pressure drop and UA coefficient at a two-phase flow regime
+- [ ] **temperature distribution along the wall - as a separate vector** -- after solver optimization
+- [ ] make coolprop (http://www.coolprop.org/) work with MATLAB
+
 2016-09-07
 ==========
 - [X] saturation curve
@@ -9,16 +20,14 @@
 - [X] change `stage` to `slicing` or smth that like, 
 - [X] use more slices
 - [X] pull initial data to separate variables (eliminate penalties, e.g. static columns)
-- [ ] find the function in refprop that determines quality of stream
-
-_function not yet found - nothing in the help file or on the web_
+- [ ] find the function in refprop that determines quality of stream -- it's `'Q'`
 
 2016-09-26
 ==========
-- [ ] refprop wrapper
-- [ ] COBYLA solver
-- [ ] Better methods for dU/dt
-- [ ] Works towards everything in terms of P-H 
+- [X] refprop wrapper
+- [ ] COBYLA solver -- cancelled
+- [ ] Better methods for dU/dt -- deferred
+- [X] Works towards everything in terms of P-H 
 
 ## ideas for future thinking & research
 - use explicit equations of state (e.g. PRSV) instead of REFPROP
