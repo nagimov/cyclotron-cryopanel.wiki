@@ -35,7 +35,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `m` - mass flow [kg/s]
 - `F` - volumetric flow [m^3/s]
 - `cp` - isobaric heat capacity [J/kgK]
-- `q` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
+- `x` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
