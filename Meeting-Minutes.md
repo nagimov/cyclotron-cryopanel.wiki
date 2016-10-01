@@ -1,6 +1,6 @@
 2016-09-30
 ==========
-- [ ] for case with a wall - swap fluids, check consistency
+- [X] for case with a wall - swap fluids, check consistency -- done, consistent
 - [ ] for case with overlapping temperature plots:
     * plot Q[i]
     * try constrained solver with an extra condition: T[i+1] >= T[i]
