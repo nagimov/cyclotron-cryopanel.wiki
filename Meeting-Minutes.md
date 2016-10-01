@@ -7,7 +7,7 @@
 - [ ] run the problem with liquid + gaseous phases without wall
 - [ ] investigate how can we do the scaling for pressure drop and UA coefficient at a two-phase flow regime
 - [ ] **temperature distribution along the wall - as a separate vector** -- after solver optimization
-- [ ] make coolprop (http://www.coolprop.org/) work with MATLAB
+- [ ] make coolprop (http://www.coolprop.org/) work with MATLAB, compare performance
 
 2016-09-07
 ==========
