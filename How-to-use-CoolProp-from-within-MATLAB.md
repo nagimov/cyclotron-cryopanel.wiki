@@ -5,8 +5,8 @@ CoolProp is a thermophysical property database and wrappers for a selection of p
 
 Full instructions page: http://www.coolprop.org/coolprop/wrappers/MATLAB/index.html#matlab
 
-Wrapper
-=======
+MATLAB Wrapper (easy syntax, slow)
+==================================
 
 Getting files
 -------------
