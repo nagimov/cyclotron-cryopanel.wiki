@@ -17,7 +17,7 @@ Getting files
 
 * the final files layout should look as follows:
 ```
-main
+D:\CoolProp_wrapper
  |- SwigRef.m
  |- CoolPropsetup.m
  |- CoolPropMATLAB_wrap.mexw64
