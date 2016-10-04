@@ -28,7 +28,7 @@ main
 ```
 
 Usage example
-=============
+-------------
 
 * the library path must be included to MATLAB files using `addpath` command as follow:
 `addpath('D:\CoolProp_wrapper\+CoolProp\')`
