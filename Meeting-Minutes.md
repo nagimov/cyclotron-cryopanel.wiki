@@ -4,7 +4,7 @@
 - [X] for case with overlapping temperature plots:
     * plot Q[i]
     * try constrained solver with an extra condition: T[i+1] >= T[i]
-- [ ] run the problem with liquid + gaseous phases without wall
+- [X] run the problem with liquid + gaseous phases without wall
 - [ ] investigate how can we do the scaling for pressure drop and UA coefficient at a two-phase flow regime
 - [ ] **temperature distribution along the wall - as a separate vector** -- after solver optimization
 - [ ] make coolprop (http://www.coolprop.org/) work with MATLAB, compare performance
