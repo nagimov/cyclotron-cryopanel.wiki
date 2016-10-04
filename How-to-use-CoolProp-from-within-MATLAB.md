@@ -35,7 +35,7 @@ Usage example
 
 * so the MWE of CoolProp usage would look as follows:
 ```
-addpath('D:\CoolProp_wrapper\+CoolProp\')
+addpath('D:\CoolProp_wrapper\')
 CoolProp.PropsSI('T','P',101325,'Q',0,'Water')
 ```
 
