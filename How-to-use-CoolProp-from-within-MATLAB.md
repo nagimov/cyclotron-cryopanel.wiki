@@ -29,3 +29,10 @@ main
 
 * the library path must be included to MATLAB files using `addpath` command as follow:
 `addpath('D:\CoolProp_wrapper\+CoolProp\')`
+
+* so the MWE of CoolProp usage would look as follows:
+```
+addpath('D:\CoolProp_wrapper\+CoolProp\')
+CoolProp.PropsSI('T','P',101325,'Q',0,'Water')
+```
+
