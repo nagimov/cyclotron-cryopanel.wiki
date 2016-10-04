@@ -31,7 +31,7 @@ Usage example
 -------------
 
 * the library path must be included to MATLAB files using `addpath` command as follow:
-`addpath('D:\CoolProp_wrapper\+CoolProp\')`
+`addpath('D:\CoolProp_wrapper\')`
 
 * so the MWE of CoolProp usage would look as follows:
 ```
