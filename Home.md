@@ -35,27 +35,39 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `M` - mass [kg]
 - `m` - mass flow [kg/s]
 - `F` - volumetric flow [m^3/s]
-- `cp` - isobaric heat capacity [J/kgK]
+- `Cp` - isobaric heat capacity [J/kgK]
 - `x` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
 - `radius` - radius [m]
 
+### Derivatives
+
+- `du_dt` - Delta of internal energy w.r.t. time
+- `dh_dx` - Delta of enthalpy energy w.r.t. length 
+- `dT_dx` - Delta of temperature w.r.t. length 
+- `dTw_dt` - Delta of wall temperature w.r.t. time 
+
 
 ### Indexing streams
 
 - streams are indexed with letters, e.g. `p_a`, `T_b`
 - inlets and outlets are indexed with `_in` and `_out`, e.g. `p_a_in`, `T_b_out`
-
+- initial conditions are `_init`
 
 ### Heat exchanger parameters
 
 - `HX_UA` - total heat-exchange coefficient (UA) [W/m^2k]
+- `k` - conductive heat-transfer coefficient 
+- `HX_slices` - number of length slices
+- `Wall_slices` - number of wall slices
+- `N` - total number of slices across heat exchanger (`1+Wall_slices+1` if two streams)
 
 *If the heat flux is constant, we use the subscript to describe the streams between which heat transfer is taking place. For example HX_UA_bc means the heat flux is from stream B to stream C*
 
 - `HX_L` - total heat exchanger length (L) [m]
+- `b_x` - wall width [m]
 
 
 ## Units
