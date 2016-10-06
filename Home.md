@@ -58,8 +58,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 
 ### Heat exchanger parameters
 
-- `HX_UA` - total heat-exchange coefficient (UA) [W/m^2k]
-- `k` - conductive heat-transfer coefficient 
+- `HX_UA` - total heat-exchange coefficient (UA) [W/K]
+- `k` - conductive heat-transfer coefficient [W/K] 
 - `HX_slices` - number of length slices
 - `Wall_slices` - number of wall slices
 - `N` - total number of slices across heat exchanger (`1+Wall_slices+1` if two streams)
