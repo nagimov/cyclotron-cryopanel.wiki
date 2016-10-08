@@ -44,10 +44,10 @@ Bugfixes and same-issue updates must be properly described in the commit message
 
 ### Derivatives
 
-- `du_dt` - Delta of internal energy w.r.t. time
-- `dh_dx` - Delta of enthalpy energy w.r.t. length 
-- `dT_dx` - Delta of temperature w.r.t. length 
-- `dTw_dt` - Delta of wall temperature w.r.t. time 
+- `dudt` - Delta of internal energy w.r.t. time
+- `dhdx` - Delta of enthalpy energy w.r.t. length 
+- `dTdx` - Delta of temperature w.r.t. length 
+- `dTdt` - Delta of wall temperature w.r.t. time 
 
 
 ### Indexing streams
