@@ -8,6 +8,7 @@ MATLAB Wrapper (easy syntax, slow)
 
 Full instructions: http://www.coolprop.org/coolprop/wrappers/MATLAB/index.html#matlab
 
+If in the end MATLAB gives `Error using loadlibrary No supported compiler or SDK was found` error, "MATLAB Support for the MinGW-w64 C/C++ Compiler from TDM-GCC" needs to be installed through Add-ons Explorer.
 Getting files
 -------------
 
