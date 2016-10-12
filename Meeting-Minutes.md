@@ -1,3 +1,11 @@
+2016-10-12
+==========
+- [ ] Check that the current (and future) models support two-phase flows 
+- [ ] Add radiative heat transfer 
+- [ ] Run various models for a long time (until dHdt ~ 0)
+
+
+
 2016-09-30
 ==========
 - [X] for case with a wall - swap fluids, check consistency -- done, consistent
