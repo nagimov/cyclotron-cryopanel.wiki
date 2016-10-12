@@ -29,7 +29,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `T` - temperature of the stream [K]
 - `T_w` - temperature of the wall [K]
 - `S` - entropy [J/(kg*K)]
-- `Q` - heat [J]
+- `Q` - heat [J] 
 - `rho` - density [kg/m^3]
 - `V` - volume [m^3]
 - `M` - mass [kg]
@@ -41,6 +41,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
 - `radius` - radius [m]
+- `sigma` - Stefan-Boltzmann constant 5.676e-8 [W/m^2 * K^4]
+- `F` - radiation heat transfer view factor
 
 ### Derivatives
 
@@ -55,6 +57,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - streams are indexed with letters, e.g. `p_a`, `T_b`
 - inlets and outlets are indexed with `_in` and `_out`, e.g. `p_a_in`, `T_b_out`
 - initial conditions are `_init`
+- `cond` - conduction
+- `rad` - radiation
 
 ### Heat exchanger parameters
 
