@@ -9,7 +9,7 @@
 2016-10-12
 ==========
 - [ ] Check that the current (and future) models support two-phase flows 
-- [ ] Add radiative heat transfer 
+- [X] Add radiative heat transfer 
 - [ ] Run various models for a long time (until dHdt ~ 0)
 
 
