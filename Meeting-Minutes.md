@@ -1,9 +1,9 @@
 2016-10-12
 ==========
 - [ ] scaled pressure drop
-- [ ] scaled UA
-- [ ] k as a function of temperature
-- [ ] investigate a memory leak in Coolprop
+- [X] scaled UA
+- [X] k as a function of temperature
+- [X] investigate a memory leak in Coolprop
 
 
 2016-10-12
