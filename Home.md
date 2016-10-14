@@ -21,7 +21,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ## Variable names
 
 
-### Thermal properties
+### Basic properties
 
 - `p` - pressure [kPa]
 - `h` - enthalpy [J/kg]
@@ -35,14 +35,22 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `M` - mass [kg]
 - `m` - mass flow [kg/s]
 - `F` - volumetric flow [m^3/s]
-- `Cp` - isobaric heat capacity [J/kgK]
 - `x` - quality (percentage of the liquid at a two-phase state), `0 <= x <= 1`
 - `As` - surface area [m^2]
 - `Ac` - cross sectional area [m^2]
 - `diam` - diameter [m]
 - `radius` - radius [m]
+
+### Heat transfer properties 
+
 - `sigma` - Stefan-Boltzmann constant 5.676e-8 [W/m^2 * K^4]
+- `Cp` - isobaric heat capacity [J/kgK]
 - `F` - radiation heat transfer view factor
+- `K` - conductive heat-transfer coefficient in solid [W/K] 
+- `L` - conductive heat-transfer coefficient in liquid [W/K] 
+- `Pr` - Prandtl number
+- `mu` - viscosity [Pa * s]
+
 
 ### Derivatives
 
@@ -57,13 +65,14 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - streams are indexed with letters, e.g. `p_a`, `T_b`
 - inlets and outlets are indexed with `_in` and `_out`, e.g. `p_a_in`, `T_b_out`
 - initial conditions are `_init`
+- external temperature for radiation is `_ext` 
 - `cond` - conduction
 - `rad` - radiation
+- `nom` - means nominal values 
 
 ### Heat exchanger parameters
 
 - `HX_UA` - total heat-exchange coefficient (UA) [W/K]
-- `k` - conductive heat-transfer coefficient [W/K] 
 - `HX_slices` - number of length slices
 - `Wall_slices` - number of wall slices
 - `N` - total number of slices across heat exchanger (`1+Wall_slices+1` if two streams)
