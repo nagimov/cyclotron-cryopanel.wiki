@@ -9,7 +9,8 @@
 2016-10-12
 ==========
 - [ ] Check that the current (and future) models support two-phase flows 
-- [X] Add radiative heat transfer 
+- [ ] Add radiative heat transfer 
+* Add radiative heat transfer between wall and an external body 
 - [ ] Run various models for a long time (until dHdt ~ 0)
 
 
