@@ -1,3 +1,7 @@
+2016-10-14
+==========
+- [ ] later on F will need to be a matrix 
+
 2016-10-12
 ==========
 - [ ] scaled pressure drop
@@ -9,7 +13,7 @@
 2016-10-12
 ==========
 - [ ] Check that the current (and future) models support two-phase flows 
-- [ ] Add radiative heat transfer 
+- [X] Add radiative heat transfer 
 * Add radiative heat transfer between wall and an external body 
 - [ ] Run various models for a long time (until dHdt ~ 0)
 
