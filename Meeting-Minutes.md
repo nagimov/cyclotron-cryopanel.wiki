@@ -1,5 +1,7 @@
 2016-10-14
 ==========
+- [ ] optimized code
+- [ ] get rid of all transposes in the code 
 - [ ] later on F will need to be a matrix 
 
 2016-10-12
