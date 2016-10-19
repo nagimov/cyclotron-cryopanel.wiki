@@ -3,8 +3,8 @@
 - [ ] basic 4-stream model, nothing in-between families of streams 
 - [ ] 4-stream model with conduction between families of streams
 - [ ] 4-stream model with conduction and radiation between families of streams
-- [ ] investigate two-phase
-     * flows check using f-solve for the whole solution (re 2-phase flows) 
+- [ ] investigate two-phase flows
+     * check using f-solve for the whole solution (re 2-phase flows) 
 
 2016-10-14
 ==========
