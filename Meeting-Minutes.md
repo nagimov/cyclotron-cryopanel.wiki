@@ -3,7 +3,8 @@
 - [ ] basic 4-stream model, nothing in-between families of streams 
 - [ ] 4-stream model with conduction between families of streams
 - [ ] 4-stream model with conduction and radiation between families of streams
-- [ ] check using f-solve for the whole solution (re 2-phase flows) 
+- [ ] investigate two-phase
+     * flows check using f-solve for the whole solution (re 2-phase flows) 
 
 2016-10-14
 ==========
@@ -24,7 +25,7 @@
 ==========
 - [ ] Check that the current (and future) models support two-phase flows 
 - [X] Add radiative heat transfer 
-* Add radiative heat transfer between wall and an external body 
+    * Add radiative heat transfer between wall and an external body 
 - [ ] Run various models for a long time (until dHdt ~ 0)
 
 
