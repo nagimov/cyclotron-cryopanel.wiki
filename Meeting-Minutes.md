@@ -1,8 +1,16 @@
+2016-10-19
+==========
+- [ ] basic 4-stream model, nothing in-between families of streams 
+- [ ] 4-stream model with conduction between families of streams
+- [ ] 4-stream model with conduction and radiation between families of streams
+- [ ] check using f-solve for the whole solution (re 2-phase flows) 
+
 2016-10-14
 ==========
 - [ ] optimized code
 - [ ] get rid of all transposes in the code 
 - [ ] later on F will need to be a matrix 
+- [ ] run radiation with high As to ensure there is warm up of both streams 
 
 2016-10-12
 ==========
