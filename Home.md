@@ -62,6 +62,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ### Solver parameters
 
 - `CP_dump` - How often do we dump the cool prop library
+- `SWITCH` - 0 for counter-current, 1 for co-current 
 - `eps` - Error between function and zero in fsolve
 - `t` - How many time steps? 
 - `delta_t` - Time delta between time steps 
