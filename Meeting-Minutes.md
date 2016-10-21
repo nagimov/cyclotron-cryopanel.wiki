@@ -3,19 +3,19 @@
 - [ ] basic 4-stream model, nothing in-between families of streams 
 - [ ] 4-stream model with conduction between families of streams
 - [ ] 4-stream model with conduction and radiation between families of streams
-- [ ] investigate two-phase flows
+- [X] investigate two-phase flows
      * check using f-solve for the whole solution (re 2-phase flows) 
 
 2016-10-14
 ==========
-- [ ] optimized code
-- [ ] get rid of all transposes in the code 
+- [X] optimized code
+- [X] get rid of all transposes in the code 
 - [ ] later on F will need to be a matrix 
-- [ ] run radiation with high As to ensure there is warm up of both streams 
+- [X] run radiation with high As to ensure there is warm up of both streams 
 
 2016-10-12
 ==========
-- [ ] scaled pressure drop
+- [X] scaled pressure drop
 - [X] scaled UA
 - [X] k as a function of temperature
 - [X] investigate a memory leak in Coolprop
@@ -23,7 +23,7 @@
 
 2016-10-12
 ==========
-- [ ] Check that the current (and future) models support two-phase flows 
+- [X] Check that the current (and future) models support two-phase flows 
 - [X] Add radiative heat transfer 
     * Add radiative heat transfer between wall and an external body 
 - [ ] Run various models for a long time (until dHdt ~ 0)
@@ -36,9 +36,9 @@
     * plot Q[i]
     * try constrained solver with an extra condition: T[i+1] >= T[i]
 - [X] run the problem with liquid + gaseous phases without wall
-- [ ] investigate how can we do the scaling for pressure drop and UA coefficient at a two-phase flow regime
-- [ ] **temperature distribution along the wall - as a separate vector** -- after solver optimization
-- [ ] make coolprop (http://www.coolprop.org/) work with MATLAB, compare performance
+- [X] investigate how can we do the scaling for pressure drop and UA coefficient at a two-phase flow regime
+- [X] **temperature distribution along the wall - as a separate vector** -- after solver optimization
+- [X] make coolprop (http://www.coolprop.org/) work with MATLAB, compare performance
 
 2016-09-07
 ==========
