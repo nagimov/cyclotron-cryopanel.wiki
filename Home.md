@@ -44,7 +44,7 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ### Heat transfer properties 
 
 - `sigma` - Stefan-Boltzmann constant 5.676e-8 [W/m^2 * K^4]
-- `Cp` - isobaric heat capacity [J/kgK]
+- `Cp` - isobaric heat capacity [J/kg * K]
 - `F` - radiation heat transfer view factor
 - `K` - conductive heat-transfer coefficient in solid [W/K] 
 - `L` - conductive heat-transfer coefficient in liquid [W/K] 
@@ -59,6 +59,12 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `dTdx` - Delta of temperature w.r.t. length 
 - `dTdt` - Delta of wall temperature w.r.t. time 
 
+### Solver parameters
+
+- `CP_dump` - How often do we dump the cool prop library
+- `eps` - Error between function and zero in fsolve
+- `t` - How many time steps? 
+- `delta_t` - Time delta between time steps 
 
 ### Indexing streams
 
