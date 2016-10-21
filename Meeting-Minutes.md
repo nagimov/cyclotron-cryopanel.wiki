@@ -1,6 +1,6 @@
 Minor Things
 ============
-- [ ] get rid of transpose in props wrappers 
+- [X] get rid of transpose in props wrappers 
 - [ ] do not re-calculate u_prev 
 - [ ] later on F will need to be a matrix 
 
