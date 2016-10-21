@@ -1,3 +1,9 @@
+Minor Things
+============
+- [ ] get rid of transpose in props wrappers 
+- [ ] do not re-calculate u_prev 
+- [ ] later on F will need to be a matrix 
+
 2016-10-19
 ==========
 - [ ] basic 4-stream model, nothing in-between families of streams 
@@ -10,7 +16,6 @@
 ==========
 - [X] optimized code
 - [X] get rid of all transposes in the code 
-- [ ] later on F will need to be a matrix 
 - [X] run radiation with high As to ensure there is warm up of both streams 
 
 2016-10-12
