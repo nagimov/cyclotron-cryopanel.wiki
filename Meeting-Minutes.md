@@ -4,6 +4,7 @@
 - [ ] add radiation heat transfer He -> wall
 - [ ] make an option for grabbing input temperatures 
 - [ ] test model at low T and phase change
+      * works, but need to double-check certain cases without using c-wrappers in the loop
 - [ ] make all constants into matrices 
 - [ ] run models for a long time 
 - [ ] report / presentation 
