@@ -1,13 +1,20 @@
+2016-10-25
+==========
+- [ ] add pressure drop
+- [ ] add radiation heat transfer He -> wall
+- [ ] make all constants into matrices 
+- [ ] run models for a long time 
+- [ ] report / presentation 
+
 Minor Things
 ============
 - [X] get rid of transpose in props wrappers 
 - [ ] do not re-calculate u_prev 
-- [ ] later on F will need to be a matrix 
 
 2016-10-19
 ==========
-- [ ] basic 4-stream model, nothing in-between families of streams 
-- [ ] 4-stream model with conduction between families of streams
+- [X] basic 4-stream model, nothing in-between families of streams 
+- [X] 4-stream model with conduction between families of streams
 - [ ] 4-stream model with conduction and radiation between families of streams
 - [X] investigate two-phase flows
      * check using f-solve for the whole solution (re 2-phase flows) 
