@@ -3,6 +3,7 @@
 - [ ] add pressure drop
 - [ ] add radiation heat transfer He -> wall
 - [ ] make an option for grabbing input temperatures 
+- [ ] test model at low T and phase change
 - [ ] make all constants into matrices 
 - [ ] run models for a long time 
 - [ ] report / presentation 
