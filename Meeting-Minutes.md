@@ -5,7 +5,7 @@
 - [ ] make an option for grabbing input temperatures 
 - [X] test model at low T and phase change
       * works, but need to double-check certain cases without using c-wrappers in the loop
-- [ ] make nominal values to be per stream 
+- [X] make nominal values to be per stream 
 - [ ] make all constants into matrices 
 - [ ] run models for a long time 
 - [ ] report / presentation 
