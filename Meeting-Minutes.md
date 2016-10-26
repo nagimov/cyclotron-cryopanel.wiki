@@ -1,9 +1,9 @@
 2016-10-25
 ==========
-- [ ] add pressure drop
-- [ ] add radiation heat transfer He -> wall
+- [X] add pressure drop
+- [X] add radiation heat transfer He -> wall
 - [ ] make an option for grabbing input temperatures 
-- [ ] test model at low T and phase change
+- [X] test model at low T and phase change
       * works, but need to double-check certain cases without using c-wrappers in the loop
 - [ ] make nominal values to be per stream 
 - [ ] make all constants into matrices 
