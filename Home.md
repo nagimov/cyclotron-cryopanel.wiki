@@ -27,7 +27,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 - `h` - enthalpy [J/kg]
 - `u` - internal energy [J/kg]
 - `T` - temperature of the stream [K]
-- `T_w` - temperature of the wall [K]
+- `T_wA` - temperature of wall A - between top/bottom [K]
+- `T_wB` - temperature of wall B - between left/right sides of the cryopanel [K]
 - `S` - entropy [J/(kg*K)]
 - `Q` - heat [J] 
 - `rho` - density [kg/m^3]
@@ -62,7 +63,8 @@ Bugfixes and same-issue updates must be properly described in the commit message
 ### Solver parameters
 
 - `CP_dump` - How often do we dump the cool prop library
-- `SWITCH` - 0 for counter-current, 1 for co-current 
+- `SW1` - 0 for counter-current, 1 for co-current 
+- `SW2` - 0 for linked streams, 1 for non-linked streams
 - `eps` - Error between function and zero in fsolve
 - `t` - How many time steps? 
 - `delta_t` - Time delta between time steps 
