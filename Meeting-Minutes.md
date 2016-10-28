@@ -2,7 +2,7 @@
 ==========
 - [X] add pressure drop
 - [X] add radiation heat transfer He -> wall
-- [ ] make an option for grabbing input temperatures 
+- [X] link streams
 - [X] test model at low T and phase change
       * works, but need to double-check certain cases without using c-wrappers in the loop
 - [X] make nominal values to be per stream 
@@ -14,12 +14,13 @@ Minor Things
 ============
 - [X] get rid of transpose in props wrappers 
 - [ ] do not re-calculate u_prev 
+      * don't think this is possible 
 
 2016-10-19
 ==========
 - [X] basic 4-stream model, nothing in-between families of streams 
 - [X] 4-stream model with conduction between families of streams
-- [ ] 4-stream model with conduction and radiation between families of streams
+- [X] 4-stream model with conduction and radiation between families of streams
 - [X] investigate two-phase flows
      * check using f-solve for the whole solution (re 2-phase flows) 
 
