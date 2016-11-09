@@ -5,8 +5,9 @@ Presentation Outline
 * (3) Goal & benefits of the project
 * (4) Chopped up cry-opanel diagram
 * (5) Design equations
-* (6) Stream Results 
-* (7) Wall Results
-* (8) 3D Plots
-* (9) Adsorption Results 
-* (10) Conclusions
+* (6) Code flow chart
+* (7) Stream Results (temperature, quality, pressure) 
+* (8) Wall Results
+* (9) 3D Plots
+* (10) Adsorption Results 
+* (11) Conclusions
