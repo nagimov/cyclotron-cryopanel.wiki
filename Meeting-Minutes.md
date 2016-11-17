@@ -1,3 +1,11 @@
+To Do List (while Ruslan is away)
+==========
+- [ ] Student Seminar Presentation (Dec 8, 2016 in auditorium)
+- [ ] Final Report 
+- [ ] Publication
+- [ ] Code clean up & double-check
+- [ ] Detailed statistical sensitivity analysis of the model 
+
 2016-10-25
 ==========
 - [X] add pressure drop
