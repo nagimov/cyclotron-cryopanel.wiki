@@ -1,4 +1,4 @@
-To Do List (while Ruslan is away)
+To Do List
 ==========
 - [ ] Student Seminar Presentation (Dec 8, 2016 in auditorium)
 - [ ] Final Report 
