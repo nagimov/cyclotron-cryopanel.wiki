@@ -1,6 +1,7 @@
 To Do List
 ==========
 - [ ] Fix wall's plots
+- [ ] Get data from cool-down & simulate 
 - [ ] COMSOL Model? 
 - [ ] Student Seminar Presentation (Dec 8, 2016 in auditorium)
 - [ ] Final Report 
