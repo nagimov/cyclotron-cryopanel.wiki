@@ -1,5 +1,7 @@
 To Do List
 ==========
+- [ ] Fix wall's plots
+- [ ] COMSOL Model? 
 - [ ] Student Seminar Presentation (Dec 8, 2016 in auditorium)
 - [ ] Final Report 
 - [ ] Publication
